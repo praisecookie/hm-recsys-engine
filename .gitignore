@@ -1,0 +1,10 @@
+# Python environments
+venv/
+__pycache__/
+
+# Big Data & Secrets
+data/
+.env
+
+# Mac junk files
+.DS_Store
